@@ -1,0 +1,31 @@
+@use "@/styles/container" as *;
+@use "@/styles/variables" as *;
+@use "@/styles/typography" as *;
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  @include container;
+  padding-block: 4rem;
+  &__accent {
+    @include bangla-accent;
+    color: $text-coral;
+  }
+
+  &__title {
+    @include display-xl-mob;
+    color: $text-default;
+    white-space: pre-line;
+  }
+
+  &__lede {
+    @include body-lg;
+    color: $text-muted;
+  }
+
+  &__divider {
+    border: none;
+    border-top: 1px solid $border-subtle;
+  }
+}

@@ -1,0 +1,20 @@
+@use "@/styles/variables" as *;
+@use "@/styles/typography" as *;
+@use "@/styles/container" as *;
+
+
+.detail-item {
+    @include flex-gap(0.5rem);
+
+    &__desc {
+        @include heading-lg;
+        color: $text-default;
+    }
+
+    &--bg {
+        background: $bg-card;
+        padding: 1.5rem;
+        border-radius: 1.5rem;
+        border: 1px solid $border-subtle;
+    }
+}

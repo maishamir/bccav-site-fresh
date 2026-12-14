@@ -1,0 +1,99 @@
+@use "../../styles/typography" as *;
+@use "../../styles/variables" as *;
+
+.event-card {
+  background-color: $bg-card;
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem 1.5rem 2rem 1.5rem;
+  border: 1px solid $border-subtle;
+  border-radius: $radius-md;
+
+  &--inverse {
+    background: $bg-dark;
+
+    .event-card__date {
+      background-color: $bg-coral;
+      color: $text-on-coral;
+    }
+
+    .event-card__title {
+      color: $text-on-coral;
+    }
+
+    .event-card__description {
+      color: $text-on-dark-muted;
+    }
+
+    .event-card__link {
+      color: $text-on-dark;
+    }
+
+    .eyebrow {
+      color: $text-marigold;
+    }
+  }
+
+  &__meta {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__date {
+    background-color: $bg-marigold;
+    display: flex;
+    flex-direction: column;
+    height: 4rem;
+    width: 4rem;
+    align-items: center;
+    justify-content: center;
+    border-radius: $radius-full;
+    color: $text-default;
+  }
+
+  &__day {
+    font-family: "Playfair Display", serif;
+    font-weight: bold;
+    font-size: 1.75rem;
+    line-height: 26px;
+    letter-spacing: -1px;
+  }
+
+  &__month {
+    font-family: "DM Sans", sans-serif;
+    font-weight: bold;
+    font-size: 0.625rem;
+    line-height: 16px;
+    letter-spacing: 20%;
+    text-transform: uppercase;
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  &__title {
+    margin-top: 3.5rem;
+    @include heading-lg;
+    color: $text-default;
+  }
+
+  &__description {
+    @include body-s;
+    color: $text-muted;
+  }
+
+  &__link {
+    @include label-button;
+    color: $text-default;
+    margin-top: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+  }
+}
+
+// TODO: REMOVE THIS

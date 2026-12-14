@@ -1,0 +1,32 @@
+@use "../../styles/typography" as *;
+@use "../../styles/variables" as *;
+
+.team-card {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    &__img-placeholder {
+        height: 19.5rem;
+        width: 19.5rem;
+        background-color: $sage-200;
+        display: flex;
+        flex-direction: column;
+        @include body-s;
+        color: $text-muted;
+        align-items: center;
+        justify-content: center;
+        border-radius: $radius-lg;
+    }
+
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: 0.25rem;
+    }
+
+    &__name {
+        @include heading-m;
+        color: $text-default;
+    }
+
+}

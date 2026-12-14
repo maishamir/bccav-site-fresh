@@ -1,0 +1,134 @@
+@use "./variables" as *;
+
+@mixin display-xl($color: $text-default) {
+  font-family: "Playfair Display", serif;
+  font-weight: bold;
+  font-size: 6rem;
+  line-height: 88px;
+  letter-spacing: -0.05em;
+  color: $color;
+}
+
+@mixin display-xl-mob($color: $text-default) {
+  font-family: "Playfair Display", serif;
+  font-weight: bold;
+  font-size: 3.5rem;
+  line-height: 54px;
+  letter-spacing: -0.05em;
+  color: $color;
+}
+
+@mixin display-lg($color: $text-default) {
+  font-family: "Playfair Display", serif;
+  font-weight: bold;
+  font-size: 3.5rem;
+  line-height: 60px;
+  letter-spacing: -0.02em;
+  color: $color;
+}
+
+@mixin display-lg-mob($color: $text-default) {
+  font-family: "Playfair Display", serif;
+  font-weight: bold;
+  font-size: 2rem;
+  line-height: 38px;
+  letter-spacing: -0.02em;
+  color: $color;
+}
+
+@mixin display-m($color: $text-default) {
+  font-family: "Playfair Display", serif;
+  font-weight: bold;
+  font-size: 2.5rem;
+  line-height: 46px;
+  letter-spacing: -0.02em;
+  color: $color;
+}
+
+@mixin heading-lg($color: $text-default) {
+  font-family: "Playfair Display", serif;
+  font-weight: bold;
+  font-size: 1.75rem;
+  line-height: 34px;
+  letter-spacing: -0.01em;
+  color: $color;
+}
+@mixin heading-m($color: $text-default) {
+  font-family: "Playfair Display", serif;
+  font-weight: bold;
+  font-size: 1.375rem;
+  line-height: 28px;
+  letter-spacing: -0.01em;
+  color: $color;
+}
+
+@mixin stat-number {
+  font-family: "Playfair Display", serif;
+  font-weight: bold;
+  font-size: 1.75rem;
+  line-height: 28px;
+}
+
+@mixin body-lg($color: $text-default) {
+  font-family: "DM Sans", sans-serif;
+  font-weight: normal;
+  font-size: 1.125rem;
+  line-height: 30px;
+  color: $color;
+}
+
+@mixin body-m($color: $text-default) {
+  font-family: "DM Sans", sans-serif;
+  font-weight: normal;
+  font-size: 1rem;
+  line-height: 26px;
+  color: $color;
+}
+
+@mixin body-s($color: $text-default) {
+  font-family: "DM Sans", sans-serif;
+  font-weight: normal;
+  font-size: 0.875rem;
+  line-height: 22px;
+  color: $color;
+  
+}
+
+@mixin label-button($color: $text-default) {
+  font-family: "DM Sans", sans-serif;
+  font-weight: bold;
+  font-size: 0.875rem;
+  line-height: 20px;
+  color: $color;
+}
+
+@mixin label-nav($color: $text-default) {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 600;
+  font-size: 0.875rem;
+  line-height: 20px;
+  color: $color;
+}
+
+@mixin label-eyebrow($color: $text-default) {
+  font-family: "DM Sans", sans-serif;
+  font-weight: bold;
+  font-size: 0.6875rem;
+  line-height: 16px;
+  letter-spacing: 0.2em;
+  color: $color;
+}
+
+@mixin bangla-accent {
+  font-family: "Tiro Bangla", serif;
+  font-weight: normal;
+  font-size: 1.25rem;
+  line-height: 30px;
+}
+
+@mixin bangla-display {
+  font-family: "Tiro Bangla", serif;
+  font-weight: normal;
+  font-size: 2.5rem;
+  line-height: 56px;
+}

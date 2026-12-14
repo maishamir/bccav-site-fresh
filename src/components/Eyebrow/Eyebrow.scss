@@ -1,0 +1,31 @@
+@use "../../styles/typography" as *;
+@use "../../styles/variables" as *;
+
+.eyebrow {
+  @include label-eyebrow;
+  text-transform: uppercase;
+  align-items: center;
+  display: flex;
+  gap: 0.75rem;
+
+  &--rule {
+    &::before {
+      content: "";
+      height: 1px;
+      width: 2rem;
+      background-color: currentColor;
+    }
+  }
+
+  &--coral {
+    color: $text-coral;
+  }
+
+  &--marigold {
+    color: $text-marigold;
+  }
+
+  &--light {
+    color: $text-on-coral;
+  }
+}

@@ -1,0 +1,26 @@
+@use "../../styles/variables" as *;
+@use "../../styles/typography" as *;
+
+
+.program-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1.5rem 0;
+    border-top: 1px solid $border-subtle;
+
+    &__number {
+        @include heading-m;
+        color: $text-coral;
+    }
+
+    &__title {
+        @include heading-m;
+        color: $text-default;
+    }
+
+    &__desc {
+        @include body-s;
+        color: $text-muted;
+    }
+}

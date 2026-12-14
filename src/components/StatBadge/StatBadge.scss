@@ -1,0 +1,26 @@
+@use "../../styles/typography" as *;
+@use "../../styles/variables" as *;
+
+.stat-badge {
+  background-color: $bg-marigold;
+  box-shadow: 0 12px 32px 0 rgba(18, 60, 58, 0.12);
+  border-radius: 1rem;
+  padding: 1rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  &__value {
+    @include stat-number;
+    color: $text-default;
+  }
+
+  &__label {
+    font-family: "DM Sans", sans-serif;
+    font-weight: bold;
+    font-size: 0.625rem;
+    line-height: 1rem;
+    letter-spacing: 0.2em;
+    color: $text-default;
+    text-transform: uppercase;
+  }
+}

@@ -1,0 +1,16 @@
+@use "@/styles/variables" as *;
+@use "@/styles/typography" as *;
+
+.link-item {
+    @include label-button;
+    color: $text-coral;
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    text-decoration: none;
+    align-self: flex-start;
+
+    &:visited {
+      color: $text-coral;
+    }
+  }

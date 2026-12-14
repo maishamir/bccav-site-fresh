@@ -1,0 +1,25 @@
+@use "../../styles/variables" as *;
+@use "../../styles/typography" as *;
+
+.resource-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-decoration: none;
+  padding: 1rem 0;
+  border-top: 1px solid $border-subtle;
+
+  &__name {
+    @include label-nav;
+    color: $text-default;
+  }
+
+  &__site {
+    @include body-s;
+    color: $text-muted;
+  }
+
+  &__icon {
+    color: $text-coral;
+  }
+}
