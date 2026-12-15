@@ -12,12 +12,11 @@ export const programs = [
   {
     id: 3,
     title: "Arts & language",
-    desc: "A living connection to Bangla language, music, movement, and story telling.",
+    desc: "A living connection to Bangla language, music, movement, and storytelling.",
   },
   {
     id: 4,
     title: "Communty care",
     desc: "Showing up for one another through shared resources and meaningful support.",
   },
-  
 ];
