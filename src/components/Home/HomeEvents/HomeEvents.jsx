@@ -1,12 +1,36 @@
-import PageHeader from '@/components/PageHeader/PageHeader'
-import React from 'react'
+import "./HomeEvents.scss";
+import LinkItem from "@/components/LinkItem/LinkItem";
+import Eyebrow from "@/components/Eyebrow/Eyebrow";
+import EventCard from "@/components/EventCard/EventCard";
+import { events } from "@/data/events";
 
-function HomeEvents() {
+function Events() {
   return (
     <section className="home-events">
-      <PageHeader />
+      <div className="home-events__top">
+        <Eyebrow text="Mark you calender" rule />
+        <h2 className="home-events__title">Gather with us.</h2>
+
+        <LinkItem text="See all events" linkTarget="/events"/>
+      </div>
+
+      <div className="home-events__cards">
+        {events.map((event) => {
+          return (
+            <EventCard
+              key={event.id}
+              month={event.month}
+              day={event.day}
+              title={event.title}
+              desc={event.desc}
+              inverse={event.inverse}
+              category={event.category}
+            />
+          );
+        })}
+      </div>
     </section>
-  )
+  );
 }
 
-export default HomeEvents
+export default Events;

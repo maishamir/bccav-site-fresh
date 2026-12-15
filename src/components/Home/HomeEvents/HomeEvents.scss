@@ -1,0 +1,20 @@
+@use "@/styles/mixins" as *;
+@use "@/styles/typography" as *;
+@use "@/styles/variables" as *;
+@use "@/styles/mixins" as *;
+
+.home-events {
+  padding-block: 5rem;
+  @include flex-gap(2rem);
+  &__top {
+    @include flex-gap(0.75rem);
+  }
+
+  &__title {
+    @include display-m;
+  }
+
+  &__cards {
+    @include flex-gap(1rem);
+  }
+}
