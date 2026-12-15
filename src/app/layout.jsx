@@ -1,5 +1,6 @@
 import "@/styles/main.scss";
-import Layout from "@/components/Layout/Layout";
+import NavBar from "@/components/NavBar/NavBar";
+import Footer from "@/components/Footer/Footer";
 
 export const metadata = {
   title: "BCCAV",
@@ -27,7 +28,9 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body>
-        <Layout>{children}</Layout>
+        <NavBar />
+        <main>{children}</main>
+        <Footer />
       </body>
     </html>
   );
