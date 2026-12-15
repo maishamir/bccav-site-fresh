@@ -27,3 +27,9 @@ body {
     margin-inline: -3rem;
   }
 }
+
+// for reduced horizontal insets for elements like the CTA Band which has a smaller margin then other sections
+.wide-inset {
+  margin-inline: -0.75rem;
+  align-self: stretch;
+}
