@@ -12,7 +12,7 @@ function SectionIntro({
   title = "Our story.",
   lede = "placeholder text",
   divider = true,
-  as: Heading = "h3",
+  as: Heading = "h2",
 }) {
   return (
     <div className="section-intro">

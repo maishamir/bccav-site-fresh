@@ -1,0 +1,25 @@
+@use "@/styles/mixins" as *;
+@use "@/styles/typography" as *;
+@use "@/styles/variables" as *;
+@use "@/styles/mixins" as *;
+
+.home-programs {
+  @include flex-gap(2.5rem);
+  padding-block: 5rem;
+  &__copy {
+    @include flex-gap(1rem);
+  }
+
+  &__title {
+    @include display-m;
+    max-width: 8ch;
+  }
+
+  &__body {
+    @include body-m;
+    color: $text-muted;
+  }
+
+  &__list {
+  }
+}
