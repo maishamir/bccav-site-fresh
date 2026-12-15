@@ -1,9 +1,9 @@
 import "./Home.scss";
 import MarqueeStrip from "@/components/Shared/MarqueeStrip/MarqueeStrip";
-import Events from "@/components/Home/HomeEvents/HomeEvents";
-import Hero from "@/components/Home/Hero/Hero";
-import HomeStory from "@/components/Home/HomeStory/HomeStory";
-import HomePrograms from "@/components/Home/HomePrograms/HomePrograms";
+import Events from "@/components/Pages/Home/HomeEvents/HomeEvents";
+import Hero from "@/components/Pages/Home/Hero/Hero";
+import HomeStory from "@/components/Pages/Home/HomeStory/HomeStory";
+import HomePrograms from "@/components/Pages/Home/HomePrograms/HomePrograms";
 import CTABand from "@/components/Shared/CTABand/CTABand";
 
 export default function Home() {
