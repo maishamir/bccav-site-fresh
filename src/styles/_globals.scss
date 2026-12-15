@@ -1,4 +1,5 @@
 @use "./variables" as *;
+@use "./mixins" as *;
 
 * {
   padding: 0;
@@ -6,17 +7,23 @@
   box-sizing: border-box;
 }
 
-$container-padding: 1.5rem;
-
 body {
   background-color: $bg-page;
 }
 
 .container {
-  padding-inline: $container-padding;
+  padding-inline: 1.5rem;
+
+  @include tablet {
+    padding-inline: 3rem;
+  }
 }
 
 .whole-width {
-  margin-inline: -$container-padding;
+  margin-inline: -1.5rem;
   align-self: stretch;
+
+  @include tablet {
+    margin-inline: -3rem;
+  }
 }

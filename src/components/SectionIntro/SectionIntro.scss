@@ -6,6 +6,11 @@
   @include flex-gap(1.5rem);
   margin-top: 4rem;
   margin-bottom: 1.5rem;
+
+  @include tablet {
+    align-items: center;
+    text-align: center;
+  }
   &__accent {
     @include bangla-accent;
     color: $text-coral;

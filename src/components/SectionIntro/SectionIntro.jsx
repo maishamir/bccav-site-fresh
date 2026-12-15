@@ -16,7 +16,7 @@ function SectionIntro({
 }) {
   return (
     <div className="section-intro">
-      <Eyebrow text={eyebrowText} rule />
+      <Eyebrow text={eyebrowText} rule className="section-into__eyebrow"/>
       {accent && <p className="section-intro__accent">{accent}</p>}
       <Heading className="section-intro__title">{title}</Heading>
       <p className="section-intro__lede">{lede}</p>
