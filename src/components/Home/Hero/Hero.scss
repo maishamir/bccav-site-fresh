@@ -13,10 +13,21 @@
     color: $decoration-coral;
   }
 
+  &__content {
+    @include desktop {
+      @include flex-gap(2rem);
+      align-items: flex-start;
+    }
+  }
   @include tablet {
-    text-align: center;
     padding-top: 2rem;
     padding-bottom: 6rem;
+  }
+
+  @include desktop {
+    @include flex-gap(4rem, row);
+    justify-content: space-between;
+    padding-bottom: 7rem;
   }
 
   &__buttons {
@@ -25,6 +36,10 @@
 
     @include tablet {
       width: auto;
+    }
+    
+    @include desktop {
+      @include flex-gap(0.75rem, row);
     }
   }
 
@@ -43,6 +58,13 @@
     border-bottom-left-radius: $radius-lg;
     position: relative;
     margin-top: 4rem;
+
+    @include desktop {
+      width: 42%;
+      height: auto;
+      aspect-ratio: 0.88;
+      margin-top: 0;
+    }
   }
 
   &__stat {
@@ -50,5 +72,9 @@
     bottom: 0;
     transform: translateY(50%);
     left: -0.5rem;
+
+    @include desktop {
+      left: -2.5rem;
+    }
   }
 }

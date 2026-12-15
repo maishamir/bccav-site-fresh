@@ -11,6 +11,12 @@
     align-items: center;
     text-align: center;
   }
+
+  @include desktop {
+    align-items: flex-start;
+    text-align: left;
+    margin-block: 0;
+  }
   &__accent {
     @include bangla-accent;
     color: $text-coral;
@@ -20,11 +26,19 @@
     @include display-xl-mob;
     color: $text-default;
     white-space: pre-line;
+
+    @include desktop {
+      @include display-xl;
+    }
   }
 
   &__lede {
     @include body-lg;
     color: $text-muted;
+
+    @include desktop {
+      max-width: 40ch;
+    }
   }
 
   &__divider {
