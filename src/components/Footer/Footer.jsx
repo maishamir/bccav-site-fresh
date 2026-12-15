@@ -1,7 +1,7 @@
 import React from "react";
 
 import "./Footer.scss";
-import Eyebrow from "../Eyebrow/Eyebrow";
+import Eyebrow from "@/components/Eyebrow/Eyebrow";
 function Footer() {
   return (
     <footer className="footer">

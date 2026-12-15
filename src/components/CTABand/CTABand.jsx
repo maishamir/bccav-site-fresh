@@ -1,7 +1,7 @@
 import React from "react";
 import "./CTABand.scss";
-import Button from "../Button/Button";
-import Eyebrow from "../Eyebrow/Eyebrow";
+import Button from "@/components/Button/Button";
+import Eyebrow from "@/components/Eyebrow/Eyebrow";
 
 function CTABand() {
   return (

@@ -1,7 +1,5 @@
 // Entry stylesheet — imported once in src/main.jsx.
 // In component .scss files, pull in tokens with:
-//   @use '../styles/variables' as *;
-//   @use '../styles/mixins' as *;
 
 @use 'globals';
 @use 'typography';

@@ -1,6 +1,6 @@
 import React from "react";
 import "./SectionIntro.scss";
-import Eyebrow from "../Eyebrow/Eyebrow";
+import Eyebrow from "@/components/Eyebrow/Eyebrow";
 
 /**
  * Renders a page header with an eyebrow, optional accent,

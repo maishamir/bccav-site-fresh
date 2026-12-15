@@ -1,8 +1,8 @@
 "use client";
 
 import "./NavBar.scss";
-import logo from "../../assets/bccav-horizontal-colour.svg";
-import Button from "../Button/Button";
+import logo from "@/assets/bccav-horizontal-colour.svg";
+import Button from "@/components/Button/Button";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { menuLinks } from "@/data/menuLinks";

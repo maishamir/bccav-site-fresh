@@ -1,6 +1,6 @@
 import React from "react";
 import "./NewsCard.scss";
-import Eyebrow from "../Eyebrow/Eyebrow";
+import Eyebrow from "@/components/Eyebrow/Eyebrow";
 import { ArrowUpRight, Image } from "lucide-react";
 
 function NewsCard({ newsDate = "Month DD, YYYY", title = "Story title" }) {

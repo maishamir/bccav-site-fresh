@@ -1,6 +1,6 @@
 import React from "react";
 import "./EventCard.scss";
-import Eyebrow from "../Eyebrow/Eyebrow";
+import Eyebrow from "@/components/Eyebrow/Eyebrow";
 import { ArrowUpRight } from "lucide-react";
 
 function EventCard({
