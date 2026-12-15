@@ -1,0 +1,45 @@
+@use "@/styles/mixins" as *;
+@use "@/styles/typography" as *;
+@use "@/styles/variables" as *;
+@use "@/styles/mixins" as *;
+
+.home-story {
+  background: $bg-dark;
+  padding: 5rem 1.5rem;
+  @include flex-gap(2.5rem);
+
+  &__img-placeholder {
+    height: 23.75rem;
+    width: 100%;
+    background: $bg-soft;
+    @include flex-gap(1rem);
+    align-items: center;
+    justify-content: center;
+    color: $text-muted;
+    @include body-s;
+    border-radius: 1.5rem 1.5rem 6em 1.5rem;
+  }
+
+  &__copy {
+    @include flex-gap(1.5rem);
+    align-items: flex-start;
+  }
+
+  &__accent {
+    @include bangla-accent;
+    color: $text-marigold;
+  }
+
+  &__title {
+    @include display-m;
+    color: white;
+    &--accent {
+      color: $text-marigold;
+    }
+  }
+
+  &__body {
+    @include body-m;
+    color: $text-on-dark-muted;
+  }
+}

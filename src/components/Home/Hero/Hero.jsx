@@ -1,13 +1,13 @@
 import Button from "@/components/Button/Button";
-import PageHeader from "@/components/PageHeader/PageHeader";
+import SectionIntro from "@/components/SectionIntro/SectionIntro";
 import StatBadge from "@/components/StatBadge/StatBadge";
 import { Image } from "lucide-react";
-import './Hero.scss';
+import "./Hero.scss";
 
 function Hero() {
   return (
     <section className="home-hero">
-      <PageHeader
+      <SectionIntro
         eyebrowText="Together, we belong"
         divider={false}
         title={

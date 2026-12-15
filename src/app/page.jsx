@@ -2,6 +2,7 @@ import "./Home.scss";
 import MarqueeStrip from "@/components/MarqueeStrip/MarqueeStrip";
 import Events from "@/components/Home/HomeEvents/HomeEvents";
 import Hero from "@/components/Home/Hero/Hero";
+import HomeStory from "@/components/Home/HomeStory/HomeStory";
 
 export default function Home() {
   return (
@@ -11,6 +12,8 @@ export default function Home() {
       <MarqueeStrip />
 
       <Events />
+
+      <HomeStory />
     </section>
   );
 }

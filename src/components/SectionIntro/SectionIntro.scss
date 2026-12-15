@@ -2,7 +2,7 @@
 @use "@/styles/typography" as *;
 @use "@/styles/mixins" as *;
 
-.header {
+.section-intro {
   @include flex-gap(1.5rem);
   margin-top: 4rem;
   margin-bottom: 1.5rem;
