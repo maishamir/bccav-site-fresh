@@ -1,6 +1,6 @@
 import "@/styles/main.scss";
-import NavBar from "@/components/NavBar/NavBar";
-import Footer from "@/components/Footer/Footer";
+import NavBar from "@/components/Layout/NavBar/NavBar";
+import Footer from "@/components/Layout/Footer/Footer";
 
 export const metadata = {
   title: "BCCAV",
