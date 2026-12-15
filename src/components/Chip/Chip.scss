@@ -1,18 +1,18 @@
-@use "../../styles/variables" as *;
-@use "../../styles/typography" as *;
+@use "@/styles/variables" as *;
+@use "@/styles/typography" as *;
 
 .chip {
-    padding: 0.5rem 1rem;
-    @include label-nav;
-    color: $text-default;
-    border: 1px solid $border-strong;
-    border-radius: $radius-full;
-    display: inline-block;
-    background-color: transparent;
+  padding: 0.5rem 1rem;
+  @include label-nav;
+  color: $text-default;
+  border: 1px solid $border-strong;
+  border-radius: $radius-full;
+  display: inline-block;
+  background-color: transparent;
 
-    &:hover {
-        cursor: pointer;
-        background-color: $button-teal;
-        color: $text-on-dark;
-    }
+  &:hover {
+    cursor: pointer;
+    background-color: $button-teal;
+    color: $text-on-dark;
+  }
 }
