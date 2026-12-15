@@ -1,6 +1,6 @@
 import React from "react";
 import "./TeamCard.scss";
-import Eyebrow from "@/components/Eyebrow/Eyebrow";
+import Eyebrow from "@/components/UI/Eyebrow/Eyebrow";
 import { Image } from "lucide-react";
 
 function TeamCard({ name = "Full Name", role = "role" }) {

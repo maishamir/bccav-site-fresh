@@ -1,4 +1,4 @@
-import Eyebrow from "@/components/Eyebrow/Eyebrow";
+import Eyebrow from "@/components/UI/Eyebrow/Eyebrow";
 import "./DetailItem.scss";
 
 function DetailItem({ text, desc, bg }) {

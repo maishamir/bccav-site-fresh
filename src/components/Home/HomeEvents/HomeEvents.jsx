@@ -1,6 +1,6 @@
 import "./HomeEvents.scss";
-import LinkItem from "@/components/LinkItem/LinkItem";
-import Eyebrow from "@/components/Eyebrow/Eyebrow";
+import LinkItem from "@/components/UI/LinkItem/LinkItem";
+import Eyebrow from "@/components/UI/Eyebrow/Eyebrow";
 import EventCard from "@/components/EventCard/EventCard";
 import { events } from "@/data/events";
 

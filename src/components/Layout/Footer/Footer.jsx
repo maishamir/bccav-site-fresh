@@ -1,7 +1,7 @@
 import React from "react";
 
 import "./Footer.scss";
-import Eyebrow from "@/components/Eyebrow/Eyebrow";
+import Eyebrow from "@/components/UI/Eyebrow/Eyebrow";
 function Footer() {
   return (
     <footer className="footer">
@@ -63,7 +63,9 @@ function Footer() {
             peoples, the Songhees, and Esquimalt Nations.
           </p>
         </div>
-        <p className="footer__accent" lang="bn">বাংলাদেশ আমার হৃদয়</p>
+        <p className="footer__accent" lang="bn">
+          বাংলাদেশ আমার হৃদয়
+        </p>
       </div>
     </footer>
   );

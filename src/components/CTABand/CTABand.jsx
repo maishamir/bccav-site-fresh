@@ -1,13 +1,12 @@
 import React from "react";
 import "./CTABand.scss";
-import Button from "@/components/Button/Button";
-import Eyebrow from "@/components/Eyebrow/Eyebrow";
+import Button from "@/components/UI/Button/Button";
+import Eyebrow from "@/components/UI/Eyebrow/Eyebrow";
 
 function CTABand() {
   return (
     <section className="cta-band">
-
-      <Eyebrow text="There's a place for you here" variant="light"/>
+      <Eyebrow text="There's a place for you here" variant="light" />
       <h2 className="cta-band__title">
         Keep our culture close. Join the community.
       </h2>

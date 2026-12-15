@@ -1,5 +1,5 @@
-import Eyebrow from "@/components/Eyebrow/Eyebrow";
-import Button from "@/components/Button/Button";
+import Eyebrow from "@/components/UI/Eyebrow/Eyebrow";
+import Button from "@/components/UI/Button/Button";
 import "./HomeStory.scss";
 import { Image } from "lucide-react";
 

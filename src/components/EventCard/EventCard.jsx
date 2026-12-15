@@ -1,6 +1,6 @@
 import React from "react";
 import "./EventCard.scss";
-import Eyebrow from "@/components/Eyebrow/Eyebrow";
+import Eyebrow from "@/components/UI/Eyebrow/Eyebrow";
 import { ArrowUpRight } from "lucide-react";
 
 function EventCard({
@@ -9,7 +9,7 @@ function EventCard({
   title = "International Mother Language Day",
   desc = "A meaningful evening honouring language and heritage.",
   inverse = false,
-  category = "Community Event"
+  category = "Community Event",
 }) {
   return (
     <article className={`event-card ${inverse ? "event-card--inverse" : ""}`}>
@@ -18,7 +18,7 @@ function EventCard({
           <span className="event-card__day">{day} </span>
           <span className="event-card__month">{month}</span>
         </p>
-        <Eyebrow text={category} variant = {`${inverse ? "inverse" : ""}`}/>
+        <Eyebrow text={category} variant={`${inverse ? "inverse" : ""}`} />
       </div>
 
       <div className="event-card__body">

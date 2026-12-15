@@ -1,6 +1,6 @@
 import React from "react";
 import "./SectionIntro.scss";
-import Eyebrow from "@/components/Eyebrow/Eyebrow";
+import Eyebrow from "@/components/UI/Eyebrow/Eyebrow";
 
 /**
  * Renders a page header with an eyebrow, optional accent,
@@ -16,7 +16,7 @@ function SectionIntro({
 }) {
   return (
     <div className="section-intro">
-      <Eyebrow text={eyebrowText} rule className="section-into__eyebrow"/>
+      <Eyebrow text={eyebrowText} rule className="section-into__eyebrow" />
       {accent && <p className="section-intro__accent">{accent}</p>}
       <Heading className="section-intro__title">{title}</Heading>
       <p className="section-intro__lede">{lede}</p>

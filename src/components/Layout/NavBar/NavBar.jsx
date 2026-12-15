@@ -2,7 +2,7 @@
 
 import "./NavBar.scss";
 import logo from "@/assets/bccav-horizontal-colour.svg";
-import Button from "@/components/Button/Button";
+import Button from "@/components/UI/Button/Button";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { menuLinks } from "@/data/menuLinks";
@@ -27,7 +27,11 @@ function NavBar() {
         onClick={() => setIsMenuOpen(!isMenuOpen)}
         className="nav-bar__menu-button"
       >
-        {isMenuOpen ? <X size={"1.25rem"} color="#123c3a"/> : <TextAlignJustify size={"1.25rem"} color="#123c3a"/>}
+        {isMenuOpen ? (
+          <X size={"1.25rem"} color="#123c3a" />
+        ) : (
+          <TextAlignJustify size={"1.25rem"} color="#123c3a" />
+        )}
       </button>
 
       <nav
