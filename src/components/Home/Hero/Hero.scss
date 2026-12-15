@@ -7,16 +7,16 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  margin-bottom: 3.5rem;
 
   &__highlight {
     display: block;
     color: $decoration-coral;
+  }
 
-    @include tablet {
-      text-align: center;
-      padding-block: 6rem
-    }
+  @include tablet {
+    text-align: center;
+    padding-top: 2rem;
+    padding-bottom: 6rem;
   }
 
   &__buttons {
@@ -43,7 +43,6 @@
     border-bottom-left-radius: $radius-lg;
     position: relative;
     margin-top: 4rem;
-    margin-bottom: 5rem;
   }
 
   &__stat {
