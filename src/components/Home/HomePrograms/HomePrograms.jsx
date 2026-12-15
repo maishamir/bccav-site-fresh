@@ -1,5 +1,5 @@
 import Eyebrow from "@/components/UI/Eyebrow/Eyebrow";
-import ProgramItem from "@/components/ProgramItem/ProgramItem";
+import ProgramItem from "@/components/Shared/ProgramItem/ProgramItem";
 import { programs } from "@/data/programs";
 import "./HomePrograms.scss";
 

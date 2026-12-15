@@ -1,5 +1,5 @@
 import Button from "@/components/UI/Button/Button";
-import SectionIntro from "@/components/SectionIntro/SectionIntro";
+import SectionIntro from "@/components/Shared/SectionIntro/SectionIntro";
 import StatBadge from "@/components/UI/StatBadge/StatBadge";
 import { Image } from "lucide-react";
 import "./Hero.scss";
