@@ -8,6 +8,10 @@
   padding: 5rem 1.5rem;
   @include flex-gap(2.5rem);
 
+  @include tablet {
+    padding: 6rem 3rem;
+  }
+
   &__img-placeholder {
     height: 23.75rem;
     width: 100%;
