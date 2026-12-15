@@ -30,6 +30,7 @@
     border-radius: 1.5rem 1.5rem 6em 1.5rem;
 
     @include desktop {
+      flex: 1;
       height: auto;
       aspect-ratio: 1.2;
       border-radius: 1.5rem 1.5rem 8rem 1.5rem;
@@ -40,6 +41,9 @@
     @include flex-gap(1.5rem);
     align-items: flex-start;
 
+    @include desktop {
+      flex: 1;
+    }
     
   }
 
@@ -65,6 +69,9 @@
     @include body-m;
     color: $text-on-dark-muted;
 
+    @include desktop {
+      max-width: 50ch;
+    }
 
   }
 }
