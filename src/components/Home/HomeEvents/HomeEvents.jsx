@@ -7,12 +7,22 @@ import { events } from "@/data/events";
 function Events() {
   return (
     <section className="home-events">
-      <div className="home-events__top">
-        <Eyebrow text="Mark you calender" rule />
-        <h2 className="home-events__title">Gather with us.</h2>
+      <div className="home-events__header">
+        <Eyebrow text="Mark your calendar" rule />
 
-        <LinkItem text="See all events" linkTarget="/events"/>
+        <div className="home-events__heading">
+          <h2 className="home-events__title">Gather with us.</h2>
+          <LinkItem text="See all events" linkTarget="/events" />
+        </div>
       </div>
+      {/* <div className="home-events__top">
+        <Eyebrow text="Mark you calender" rule />
+        <div>
+          <h2 className="home-events__title">Gather with us.</h2>
+
+          <LinkItem text="See all events" linkTarget="/events" />
+        </div>
+      </div> */}
 
       <div className="home-events__cards">
         {events.map((event) => {
