@@ -12,6 +12,12 @@
     padding: 6rem 3rem;
   }
 
+  @include desktop {
+    @include flex-gap(5rem, row);
+    padding: 7rem 3rem;
+    align-items: center;
+  }
+
   &__img-placeholder {
     height: 23.75rem;
     width: 100%;
@@ -22,11 +28,19 @@
     color: $text-muted;
     @include body-s;
     border-radius: 1.5rem 1.5rem 6em 1.5rem;
+
+    @include desktop {
+      height: auto;
+      aspect-ratio: 1.2;
+      border-radius: 1.5rem 1.5rem 8rem 1.5rem;
+    }
   }
 
   &__copy {
     @include flex-gap(1.5rem);
     align-items: flex-start;
+
+    
   }
 
   &__accent {
@@ -37,6 +51,11 @@
   &__title {
     @include display-m;
     color: white;
+
+    @include desktop {
+      @include display-lg(white);
+      max-width: 12ch;
+    }
     &--accent {
       color: $text-marigold;
     }
@@ -45,5 +64,7 @@
   &__body {
     @include body-m;
     color: $text-on-dark-muted;
+
+
   }
 }
