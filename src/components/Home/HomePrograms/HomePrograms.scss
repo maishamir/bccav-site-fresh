@@ -18,8 +18,18 @@
   &__body {
     @include body-m;
     color: $text-muted;
+
+    @include tablet {
+      max-width: 30ch;
+    }
   }
 
   &__list {
+
+    @include tablet {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+    }
   }
 }

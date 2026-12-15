@@ -17,7 +17,9 @@ export default function Home() {
 
       <HomeStory />
       <HomePrograms />
-      <CTABand />
+      <div className="wide-inset">
+        <CTABand />
+      </div>
     </section>
   );
 }
