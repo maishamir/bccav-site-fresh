@@ -6,6 +6,10 @@
 .home-programs {
   @include flex-gap(2.5rem);
   padding-block: 5rem;
+
+  @include desktop {
+    @include flex-gap(5rem, row)
+  }
   &__copy {
     @include flex-gap(1rem);
   }
@@ -13,6 +17,10 @@
   &__title {
     @include display-m;
     max-width: 8ch;
+
+    @include desktop {
+      @include display-lg;
+    }
   }
 
   &__body {
@@ -22,6 +30,10 @@
     @include tablet {
       max-width: 30ch;
     }
+
+    @include desktop {
+      max-width: 40ch;
+    }
   }
 
   &__list {
@@ -30,6 +42,11 @@
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 1.5rem;
+    }
+
+    @include desktop {
+      row-gap: 0.5rem;
+      column-gap: 2.5rem;
     }
   }
 }

@@ -5,14 +5,13 @@
 .cta-band {
   padding: 4rem 1.5rem;
   background-color: $bg-coral;
-  display: flex;
-  flex-direction: column;
+  @include flex-gap(1.5rem);
   align-items: center;
-  gap: 1.5rem;
   text-align: center;
   border-radius: 1.5rem;
   @include desktop {
     padding: 5rem 3rem;
+    gap: 2rem;
   }
 
   &__title {
@@ -23,18 +22,19 @@
     letter-spacing: -2%;
 
     @include tablet {
-
     }
     @include desktop {
-      @include display-lg;
+      @include display-lg(white);
+      max-width: 50%;
     }
   }
 
   &__text {
     @include body-m;
     color: $text-on-coral;
-  }
 
-  &__cta {
+    @include desktop {
+      max-width: 50ch;
+    }
   }
 }

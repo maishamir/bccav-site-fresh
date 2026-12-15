@@ -33,4 +33,8 @@ body {
 .wide-inset {
   margin-inline: -0.75rem;
   align-self: stretch;
+
+  @include desktop {
+    margin-inline: -1rem;
+  }
 }
