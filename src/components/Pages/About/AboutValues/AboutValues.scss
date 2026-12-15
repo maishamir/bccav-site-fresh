@@ -2,3 +2,33 @@
 @use "@/styles/typography" as *;
 @use "@/styles/variables" as *;
 @use "@/styles/mixins" as *;
+
+.about-values {
+  background-color: $bg-dark;
+  padding-inline: 1.5rem;
+  padding-block: 5rem;
+  @include flex-gap(2rem);
+
+  &__intro {
+    @include flex-gap(0.75rem);
+  }
+
+  &__title {
+    @include display-m(white);
+  }
+
+  &__items {
+    @include flex-gap(2rem);
+  }
+}
+
+.value-item {
+  @include flex-gap(0.75rem);
+  &__title {
+    @include heading-lg($text-marigold);
+  }
+
+  &__desc {
+    @include body-m($text-on-dark-muted);
+  }
+}

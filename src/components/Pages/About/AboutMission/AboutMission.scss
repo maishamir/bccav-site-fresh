@@ -1,0 +1,17 @@
+@use "@/styles/mixins" as *;
+@use "@/styles/typography" as *;
+@use "@/styles/variables" as *;
+
+.about-mission {
+  background: $bg-soft;
+  padding-inline: 1.5rem;
+  padding-block: 5rem;
+
+  &__title {
+    @include display-m;
+  }
+
+  &__grid {
+    @include flex-gap(1rem);
+  }
+}

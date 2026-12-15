@@ -7,7 +7,7 @@ export const missions = [
   {
     id: 2,
     title: "Cultural identity",
-    desc: "Supporting language, musc, food, and traditons so they carry on to the next generation.",
+    desc: "Supporting language, music, food, and traditions so they carry on to the next generation.",
   },
   {
     id: 3,
