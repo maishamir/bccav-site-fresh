@@ -6,7 +6,17 @@
   box-sizing: border-box;
 }
 
+$container-padding: 1.5rem;
 
 body {
   background-color: $bg-page;
+}
+
+.container {
+  padding-inline: $container-padding;
+}
+
+.whole-width {
+  margin-inline: -$container-padding;
+  align-self: stretch;
 }

@@ -3,6 +3,17 @@ import "./Button.scss";
 import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";
 
+/*
+ * text — Button label. Defaults to "Explore upcoming events".
+ * arrow — Shows an up-right arrow by default. Set to false to hide it.
+ *
+ * Button variants
+ *
+ * primary   — Solid teal for the main action (default).
+ * secondary — Outlined for less prominent actions.
+ * accent    — Solid coral for actions that need extra attention.
+ * inverse   — Light background for use on dark sections.
+ */
 function Button({
   text = "Explore upcoming events",
   variant = "primary",

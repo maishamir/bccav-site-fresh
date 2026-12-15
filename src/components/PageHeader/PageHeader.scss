@@ -1,13 +1,11 @@
-@use "@/styles/container" as *;
 @use "@/styles/variables" as *;
 @use "@/styles/typography" as *;
+@use "@/styles/mixins" as *;
 
 .header {
-  display: flex;
-  flex-direction: column;
-  gap: 1.25rem;
-  @include container;
-  padding-block: 4rem;
+  @include flex-gap(1.5rem);
+  margin-top: 4rem;
+  margin-bottom: 1.5rem;
   &__accent {
     @include bangla-accent;
     color: $text-coral;
