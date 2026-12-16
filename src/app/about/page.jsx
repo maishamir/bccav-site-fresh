@@ -20,7 +20,9 @@ function About() {
       <AboutMission />
       <AboutValues />
       <AboutHistory />
-      <CTABand />
+      <div className="wide-inset">
+        <CTABand />
+      </div>
     </section>
   );
 }

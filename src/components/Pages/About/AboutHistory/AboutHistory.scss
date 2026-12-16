@@ -1,4 +1,34 @@
 @use "@/styles/mixins" as *;
 @use "@/styles/typography" as *;
 @use "@/styles/variables" as *;
-@use "@/styles/mixins" as *;
+
+.about-history {
+    @include flex-gap(2rem);
+    padding-block: 5rem;
+    &__intro {
+        @include flex-gap(0.75rem);
+    }
+
+    &__title {
+        @include display-m;
+    }
+
+    &__items {
+        @include flex-gap(2rem);
+    }
+}
+
+.history-item {
+    @include flex-gap(0.5rem);
+    border-top: 2px solid $decoration-coral;
+    padding-top: 1.25rem;
+
+    &__title {
+        @include stat-number;
+        color: $text-coral;
+    }
+
+    &__desc {
+        @include body-m;
+    }
+}
