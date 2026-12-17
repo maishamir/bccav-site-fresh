@@ -4,7 +4,7 @@ import SchoolLearning from '@/components/Pages/BanglaSchool/SchoolLearning/Schoo
 import SchoolRegister from '@/components/Pages/BanglaSchool/SchoolRegister/SchoolRegister'
 import CTABand from '@/components/Shared/CTABand/CTABand'
 import SectionIntro from '@/components/Shared/SectionIntro/SectionIntro'
-import React from 'react'
+import "./BanglaSchool.scss"
 
 function BanglaSchool() {
   return (
