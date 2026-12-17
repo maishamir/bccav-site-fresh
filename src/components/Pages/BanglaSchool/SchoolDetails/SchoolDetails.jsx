@@ -11,7 +11,7 @@ function SchoolDetails() {
 
       <div className="school-details__list">
         {details.map(detail => {
-          return <DetailItem key={detail.id} label={detail.label} desc={detail.desc}  />
+          return <DetailItem key={detail.id} label={detail.label} desc={detail.desc} bg />
         })}
       </div>
     </section>
