@@ -18,7 +18,7 @@ function Button({
   text = "Explore upcoming events",
   variant = "primary",
   arrow = true,
-  toURL,
+  toURL = "#",
   href,
 }) {
   if (toURL) {
