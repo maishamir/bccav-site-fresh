@@ -1,0 +1,29 @@
+@use "@/styles/typography" as *;
+@use "@/styles/variables" as *;
+@use "@/styles/mixins" as *;
+
+.resources-list {
+  padding-top: 2rem;
+  padding-bottom: 5rem;
+  @include flex-gap(2rem);
+
+  &__items {
+    @include flex-gap(1.5rem);
+  }
+
+  &__note {
+    @include body-m($text-muted);
+  }
+}
+
+.resource-card {
+  // background: white;
+  background: $bg-card;
+  @include flex-gap(1.5rem);
+  padding: 1.5rem;
+  border-radius: 1.5rem;
+  border: 1px solid $border-subtle;
+  &__category {
+    @include heading-lg;
+  }
+}
