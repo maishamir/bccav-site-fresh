@@ -1,0 +1,20 @@
+@use "@/styles/typography" as *;
+@use "@/styles/variables" as *;
+@use "@/styles/mixins" as *;
+
+.team-execs {
+  @include flex-gap(2rem);
+  padding-top: 2rem;
+  padding-bottom: 5rem;
+
+  &__title {
+    @include display-lg-mob;
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 2rem;
+    column-gap: 1rem;
+  }
+}

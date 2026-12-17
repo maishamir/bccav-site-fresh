@@ -5,6 +5,7 @@
 .school-register {
     background: $bg-dark;
     padding: 5rem 1.5rem;
+    margin-bottom: 1rem;
     @include flex-gap(2rem);
     &__copy {
         @include flex-gap(1rem);
