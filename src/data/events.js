@@ -1,4 +1,4 @@
-export const events = [
+export const upcoming = [
   {
     id: 1,
     day: 21,
@@ -25,5 +25,27 @@ export const events = [
     title: "Bangladesh Mela",
     desc: "Music, dance, flavours and stories from across Bangladesh.",
     inverse: true,
+  },
+];
+
+
+export const past = [
+  {
+    id: 1,
+    eventDate: "Apr 20, 2024",
+    name: "BCCAV Eid Potluck",
+    category: "Community",
+  },
+  {
+    id: 2,
+    eventDate: "[DATE]",
+    name: "[PAST EVENT]",
+    category: "[CATEGORY]",
+  },
+  {
+    id: 3,
+    eventDate: "[DATE]",
+    name: "[PAST EVENT]",
+    category: "[CATEGORY]",
   },
 ];

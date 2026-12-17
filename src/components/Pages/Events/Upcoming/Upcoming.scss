@@ -1,0 +1,24 @@
+@use "@/styles/typography" as *;
+@use "@/styles/variables" as *;
+@use "@/styles/mixins" as *;
+
+.events-upcoming {
+    padding-top: 2rem;
+    padding-bottom: 5rem;
+    @include flex-gap(2rem);
+  &__header {
+    @include flex-gap(1.5rem);
+  }
+  &__title {
+    @include display-lg-mob;
+  }
+
+  &__filters {
+    @include flex-gap(0.5rem, row);
+    flex-wrap: wrap;
+  }
+
+  &__list {
+    @include flex-gap(1.5rem);
+  }
+}

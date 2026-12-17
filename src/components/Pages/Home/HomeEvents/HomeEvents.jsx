@@ -2,7 +2,7 @@ import "./HomeEvents.scss";
 import LinkItem from "@/components/UI/LinkItem/LinkItem";
 import Eyebrow from "@/components/UI/Eyebrow/Eyebrow";
 import EventCard from "@/components/Cards/EventCard/EventCard";
-import { events } from "@/data/events";
+import { upcoming } from "@/data/events";
 
 function Events() {
   return (
@@ -25,7 +25,7 @@ function Events() {
       </div> */}
 
       <div className="home-events__cards">
-        {events.map((event) => {
+        {upcoming.map((event) => {
           return (
             <EventCard
               key={event.id}
