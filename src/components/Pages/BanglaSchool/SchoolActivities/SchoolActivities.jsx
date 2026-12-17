@@ -4,9 +4,9 @@ import { activities } from "@/data/activities";
 import ProgramItem from "@/components/Shared/ProgramItem/ProgramItem";
 
 function SchoolActivities() {
-  return <section className="school-activities">
+  return <section className="school-activities whole-width">
     <div className="school-activities__header">
-      <Eyebrow />
+      <Eyebrow text="Beyond the classroom" rule/>
       <h2 className="school-activities__title">Learning out in the world.</h2>
     </div>
 

@@ -1,3 +1,17 @@
 @use "@/styles/variables" as *;
 @use "@/styles/typography" as *;
 @use "@/styles/mixins" as *;
+
+
+.school-activities {
+    background: $bg-soft;
+    padding-inline: 1.5rem;
+    padding-block: 5rem;
+    @include flex-gap(2rem);
+    &__header {
+        @include flex-gap(0.75rem);
+    }
+    &__title {
+        @include display-m;
+    }
+}
