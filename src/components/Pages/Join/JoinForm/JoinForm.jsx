@@ -30,7 +30,7 @@ function JoinForm() {
         labelText="How would you like to be involved? (optional)"
       />
 
-      <label className="subscribe" htmlFor="subscribe">
+      <label className="join-form__subscribe" htmlFor="subscribe">
         <input type="checkbox" name="subscribe" id="subscribe" className="subscribe__input"/>I agree to
         receive emails from BCCAV. I can unsubscribe at any time.
       </label>
