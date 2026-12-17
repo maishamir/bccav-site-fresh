@@ -4,7 +4,7 @@ import Button from "@/components/UI/Button/Button";
 
 function SchoolRegister() {
   return (
-    <section className="school-register">
+    <section className="school-register whole-width">
       <div className="school-register__copy">
         <Eyebrow variant="marigold"/>
         <h2 className="school-register__title">Enrol your child.</h2>
