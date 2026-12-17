@@ -1,0 +1,9 @@
+@use "@/styles/typography" as *;
+@use "@/styles/variables" as *;
+@use "@/styles/mixins" as *;
+
+.contact-details {
+  padding-top: 2rem;
+  padding-bottom: 4rem;
+  @include flex-gap(2rem);
+}

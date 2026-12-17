@@ -1,0 +1,19 @@
+@use "@/styles/typography" as *;
+@use "@/styles/variables" as *;
+@use "@/styles/mixins" as *;
+
+.contact-form {
+  background: $bg-card;
+  padding: 1.5rem;
+  @include flex-gap(1.25rem);
+  border-radius: 1.5rem;
+  border: 1px solid $border-subtle;
+  margin-bottom: 5rem;
+  &__title {
+    @include heading-lg;
+  }
+
+  &__button {
+    align-self: flex-start;
+  }
+}
