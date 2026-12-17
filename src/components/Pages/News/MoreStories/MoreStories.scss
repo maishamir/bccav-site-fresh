@@ -1,0 +1,16 @@
+@use "@/styles/variables" as *;
+@use "@/styles/typography" as *;
+@use "@/styles/mixins" as *;
+
+.more-stories {
+    background-color: $bg-soft;
+    padding: 5rem 1.5rem;
+    @include flex-gap(2rem);
+    &__title {
+        @include display-lg-mob;
+    }
+
+    &__list {
+        @include flex-gap(1.5rem);
+    }
+}

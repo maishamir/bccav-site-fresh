@@ -4,6 +4,8 @@
 
 .news-featured {
     @include flex-gap(2rem);
+    padding-top: 2rem;
+    padding-bottom: 5rem;
   &__img-placeholder {
     background-color: $bg-soft;
     height: 13.625rem;

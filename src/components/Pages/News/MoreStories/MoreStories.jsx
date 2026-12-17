@@ -4,7 +4,7 @@ import { news } from "@/data/news";
 
 function MoreStories() {
   return (
-    <section className="more-stories">
+    <section className="more-stories whole-width">
       <h2 className="more-stories__title">More Stories</h2>
       <div className="more-stories__list">
         {news.map((news) => {
