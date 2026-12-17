@@ -1,13 +1,11 @@
 export const benefits = [
   {
     id: 1,
-    num: "01",
     title: "Event invitations",
     desc: "Be the first to hear about festivals, potlucks, and gatherings.",
   },
   {
     id: 2,
-    num: "02",
     title: "Community updates",
     desc: "Important news from BCCAV, straight to your inbox.",
   },

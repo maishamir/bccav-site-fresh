@@ -70,7 +70,7 @@ function NavBar() {
             </Link>
           );
         })}
-        <Button text="Become a member" variant="accent" toURL="/join-us" />
+        <Button text="Become a member" variant="accent" toURL="/join" />
       </nav>
 
       <nav className="nav-bar__links nav-bar__links--desktop">
@@ -89,7 +89,7 @@ function NavBar() {
       </nav>
 
       <div className="nav-bar__cta">
-        <Button text="Become a member" variant="accent" toURL="/join-us" />
+        <Button text="Become a member" variant="accent" toURL="/join" />
       </div>
     </nav>
   );

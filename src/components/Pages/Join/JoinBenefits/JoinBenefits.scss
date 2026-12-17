@@ -1,0 +1,19 @@
+@use "@/styles/mixins" as *;
+@use "@/styles/typography" as *;
+@use "@/styles/variables" as *;
+
+.join-benefits {
+  @include flex-gap(2rem);
+  padding-top: 2rem;
+  padding-bottom: 5rem;
+
+
+  &__title {
+    @include heading-lg;
+    margin-bottom: 2rem;
+  }
+
+  &__list {
+    @include flex-gap(2rem);
+  }
+}
