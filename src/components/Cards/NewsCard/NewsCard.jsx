@@ -1,9 +1,14 @@
 import React from "react";
 import "./NewsCard.scss";
 import Eyebrow from "@/components/UI/Eyebrow/Eyebrow";
-import { ArrowUpRight, Image } from "lucide-react";
+import { Image } from "lucide-react";
+import LinkItem from "@/components/UI/LinkItem/LinkItem";
 
-function NewsCard({ newsDate = "Month DD, YYYY", title = "Story title" }) {
+function NewsCard({
+  newsDate = "Month DD, YYYY",
+  title = "Story title",
+  newsURL = "#",
+}) {
   return (
     <article className="news-card">
       <div className="news-card__img-placeholder">
@@ -13,9 +18,7 @@ function NewsCard({ newsDate = "Month DD, YYYY", title = "Story title" }) {
 
       <Eyebrow text={newsDate} />
       <h3 className="news-card__title">{title}</h3>
-      <a href="#" className="news-card__link">
-        Read more <ArrowUpRight size={"1rem"} />
-      </a>
+      <LinkItem linkTarget={newsURL} />
     </article>
   );
 }
