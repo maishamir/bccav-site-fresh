@@ -19,12 +19,17 @@
 
     &__items {
         @include flex-gap(2rem);
+
+        @include desktop {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+        }
     }
 }
 
 .history-item {
     @include flex-gap(0.5rem);
-    border-top: 2px solid $decoration-coral;
+    border-top: 1px solid $decoration-coral;
     padding-top: 1.25rem;
 
     &__title {

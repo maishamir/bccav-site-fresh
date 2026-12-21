@@ -6,14 +6,23 @@
   background: $bg-soft;
   padding-inline: 1.5rem;
   padding-block: 5rem;
+  @include flex-gap(2rem);
 
   @include tablet {
     padding: 6rem 3rem;
+    @include flex-gap(2.5rem);
+    
+  }
+
+  @include desktop {
   }
 
   &__section-intro {
     @include tablet {
       align-items: flex-start;
+    }
+
+    @include desktop {
     }
   }
 
@@ -32,6 +41,10 @@
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 1.5rem;
+    }
+
+    @include desktop {
+      gap: 2.5rem;
     }
   }
 }

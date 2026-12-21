@@ -11,7 +11,9 @@
 
   @include tablet {
     padding: 6rem 3rem;
+    @include flex-gap(2.5rem);
   }
+  
 
   &__intro {
     @include flex-gap(0.75rem);
@@ -23,6 +25,10 @@
 
   &__items {
     @include flex-gap(2rem);
+
+    @include desktop {
+      @include flex-gap(2.5rem, row);
+    }
   }
 }
 

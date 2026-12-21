@@ -6,6 +6,11 @@
 .about-intro {
   @include flex-gap(2rem);
   padding-bottom: 5rem;
+
+  @include desktop {
+    @include flex-gap(5rem, row);
+    align-items: center;
+  }
   &__img-placeholder {
     height: 15.875rem;
     width: 100%;

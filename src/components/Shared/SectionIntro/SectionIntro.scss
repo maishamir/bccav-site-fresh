@@ -27,7 +27,7 @@
     white-space: pre-line;
 
     @include desktop {
-      @include display-xl;
+      @include display-lg;
     }
   }
 
@@ -36,7 +36,7 @@
     color: $text-muted;
 
     @include desktop {
-      max-width: 40ch;
+      max-width: 50ch;
     }
   }
 
