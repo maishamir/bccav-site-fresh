@@ -7,12 +7,30 @@
   padding-bottom: 5rem;
   @include flex-gap(2rem);
 
+  @include tablet {
+    gap: 5rem;
+  }
+
+  
+
   &__items {
     @include flex-gap(1.5rem);
+    @include tablet {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      // place-items: start;
+      align-items: start;
+    }
   }
+
+  
 
   &__note {
     @include body-m($text-muted);
+
+    @include tablet {
+      text-align: center;
+    }
   }
 }
 
