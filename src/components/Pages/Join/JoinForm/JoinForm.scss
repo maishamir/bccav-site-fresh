@@ -17,6 +17,10 @@
       margin: 0 auto;
       margin-bottom: 5rem
     }
+
+    @include desktop {
+      flex: 1;
+    }
     &__title {
         @include heading-lg;
     }
