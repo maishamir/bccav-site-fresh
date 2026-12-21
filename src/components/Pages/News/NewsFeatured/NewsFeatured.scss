@@ -6,6 +6,10 @@
     @include flex-gap(2rem);
     padding-top: 2rem;
     padding-bottom: 5rem;
+    @include desktop {
+      @include flex-gap(5rem, row);
+      align-items: center;
+    }
   &__img-placeholder {
     background-color: $bg-soft;
     height: 13.625rem;
@@ -18,10 +22,18 @@
     @include tablet {
       height: 26.0625rem;
     }
+
+    @include desktop {
+      flex: 1;
+    }
   }
 
   &__copy {
     @include flex-gap(1.25rem);
+
+    @include desktop {
+      flex: 1;
+    }
   }
 
   &__title {
