@@ -3,14 +3,24 @@
 @use "@/styles/mixins" as *;
 
 .more-stories {
-    background-color: $bg-soft;
-    padding: 5rem 1.5rem;
-    @include flex-gap(2rem);
-    &__title {
-        @include display-lg-mob;
-    }
+  background-color: $bg-soft;
+  padding: 5rem 1.5rem;
+  @include flex-gap(2rem);
 
-    &__list {
-        @include flex-gap(1.5rem);
+  @include tablet {
+    padding: 6rem 3rem;
+  }
+  &__title {
+    @include display-lg-mob;
+  }
+
+  &__list {
+    @include flex-gap(1.5rem);
+
+    @include tablet {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      row-gap: 3rem;
     }
+  }
 }
