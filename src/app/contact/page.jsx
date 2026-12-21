@@ -16,8 +16,10 @@ function Contact() {
         }
       />
 
-      <ContactDetails />
-      <ContactForm />
+      <div className="contact__content">
+        <ContactDetails />
+        <ContactForm />
+      </div>
       <div className="wide-inset">
         <CTABand />
       </div>
