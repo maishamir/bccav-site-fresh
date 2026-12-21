@@ -7,11 +7,31 @@
   padding-inline: 1.5rem;
   padding-block: 5rem;
 
+  @include tablet {
+    padding: 6rem 3rem;
+  }
+
+  &__section-intro {
+    @include tablet {
+      align-items: flex-start;
+    }
+  }
+
   &__title {
     @include display-m;
+
+    @include tablet {
+      font-size: 2.25rem;
+    }
   }
 
   &__grid {
     @include flex-gap(1rem);
+
+    @include tablet {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+    }
   }
 }

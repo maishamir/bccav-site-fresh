@@ -12,6 +12,7 @@ function AboutMission() {
         title="What we work towards."
         titleClassName="about-mission__title"
         divider={false}
+        sectionClassName = "about-mission__section-intro"
       />
 
       <div className="about-mission__grid">

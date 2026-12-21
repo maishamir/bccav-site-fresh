@@ -4,33 +4,40 @@
 @use "@/styles/mixins" as *;
 
 .about-intro {
-    @include flex-gap(2rem);
-    padding-bottom: 5rem;
-    &__img-placeholder{
-        height: 15.875rem;
-        width: 100%;
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        color: $text-muted;
-        background-color: $sage-200;
-        margin-top: 4rem;
-        @include body-s;
-        border-radius: 1.5rem;
-        border-bottom-right-radius: 9rem;
-    }
+  @include flex-gap(2rem);
+  padding-bottom: 5rem;
+  &__img-placeholder {
+    height: 15.875rem;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: $text-muted;
+    background-color: $sage-200;
+    margin-top: 4rem;
+    @include body-s;
+    border-radius: 1.5rem;
+    border-bottom-right-radius: 9rem;
 
-    &__copy {
-        @include flex-gap(1.5rem);
+    @include tablet {
+      height: 26.0625rem;
     }
+  }
 
-    &__title {
-        @include display-lg-mob;
-    }
+  @include tablet {
+    padding-bottom: 8.75rem;
+  }
+  &__copy {
+    @include flex-gap(1.5rem);
+  }
 
-    &__text {
-        @include body-lg($text-muted);
-        @include flex-gap(1.5rem);
-    }
+  &__title {
+    @include display-lg-mob;
+  }
+
+  &__text {
+    @include body-lg($text-muted);
+    @include flex-gap(1.5rem);
+  }
 }

@@ -14,9 +14,10 @@ function SectionIntro({
   divider = true,
   as: Heading = "h2",
   titleClassName = "",
+  sectionClassName = ""
 }) {
   return (
-    <div className="section-intro">
+    <div className={`section-intro ${sectionClassName}`}>
       <Eyebrow text={eyebrowText} rule className="section-intro__eyebrow" />
       {accent && <p className="section-intro__accent" lang="bn">{accent}</p>}
       <Heading className={`section-intro__title ${titleClassName}`}>

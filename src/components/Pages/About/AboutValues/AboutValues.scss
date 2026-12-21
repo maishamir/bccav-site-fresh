@@ -9,6 +9,10 @@
   padding-block: 5rem;
   @include flex-gap(2rem);
 
+  @include tablet {
+    padding: 6rem 3rem;
+  }
+
   &__intro {
     @include flex-gap(0.75rem);
   }

@@ -5,6 +5,10 @@
 .about-history {
     @include flex-gap(2rem);
     padding-block: 5rem;
+
+    @include tablet {
+        gap: 2.5rem;
+    }
     &__intro {
         @include flex-gap(0.75rem);
     }
