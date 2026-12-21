@@ -32,6 +32,7 @@ function JoinBenefits() {
               key={involvement.id}
               label={involvement.label}
               url={involvement.url}
+              name={involvement.name}
             />
           );
         })}
