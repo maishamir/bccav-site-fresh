@@ -22,11 +22,31 @@
   @include flex-gap(1.5rem);
   padding-block: 1.5rem;
   border-top: 1px solid $border-subtle;
+
+  @include desktop {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
   &__name {
     @include heading-m;
   }
 
   &__category {
     @include body-s($text-muted);
+  }
+
+  &__meta {
+    @include flex-gap(1.5rem);
+    @include tablet {
+
+    }
+  }
+
+  &__content {
+    @include flex-gap(1.5rem);
+    @include tablet {
+      flex-direction: row
+    }
   }
 }
