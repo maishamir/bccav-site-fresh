@@ -9,7 +9,7 @@ import "./BanglaSchool.scss"
 function BanglaSchool() {
   return (
     <section className="bangla-school container">
-      <SectionIntro eyebrowText={"BCCAV Bangla School"} accent={"বাংলা স্কুল"} title={<>Bangla <br /> School.</>} lede={"A place for young learners to connect with Bangaldeshi culture and grow their Bangla language skills."}/>
+      <SectionIntro eyebrowText={"BCCAV Bangla School"} accent={"বাংলা স্কুল"} title={<>Bangla School.</>} lede={"A place for young learners to connect with Bangaldeshi culture and grow their Bangla language skills."}/>
       <SchoolLearning />
       <SchoolActivities />
       <SchoolDetails />

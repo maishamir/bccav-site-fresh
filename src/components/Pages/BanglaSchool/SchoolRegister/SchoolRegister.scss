@@ -11,8 +11,17 @@
     @include tablet {
         padding: 6rem 3rem;
     }
+
+    @include desktop {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
     &__copy {
         @include flex-gap(1rem);
+        @include desktop {
+            flex: 1;
+        }
     }
 
     &__title {
@@ -29,6 +38,13 @@
 
         @include tablet {
             flex-direction: row;
+        }
+
+        @include desktop {
+            align-items: flex-end;
+            flex-direction: column;
+            flex: 1;
+            
         }
     }
 }
