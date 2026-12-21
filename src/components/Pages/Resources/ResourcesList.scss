@@ -21,6 +21,10 @@
       // place-items: start;
       align-items: start;
     }
+
+    @include desktop {
+      grid-template-columns: repeat(3, 1fr);
+    }
   }
 
   
