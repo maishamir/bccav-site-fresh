@@ -5,11 +5,20 @@
 .school-details {
     padding-block: 5rem;
     @include flex-gap(2rem);
+
+    @include tablet {
+        padding-block: 6rem;
+    }
     &__title {
         @include display-lg-mob;
     }
 
     &__list {
        @include flex-gap(2rem); 
+
+       @include tablet {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+       }
     }
 }

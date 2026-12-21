@@ -14,10 +14,19 @@
     align-items: center;
     justify-content: center;
     @include body-s($text-muted);
+
+    @include tablet {
+      height: 26.0625rem;
+      border-radius: 500px 500px 1.5rem 1.5rem;
+    }
   }
 
   &__copy {
     @include flex-gap(1.25rem);
+
+    @include tablet {
+      margin-top: 4rem;
+    }
   }
 
   &__title {

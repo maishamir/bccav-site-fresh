@@ -2,16 +2,28 @@
 @use "@/styles/typography" as *;
 @use "@/styles/mixins" as *;
 
-
 .school-activities {
-    background: $bg-soft;
-    padding-inline: 1.5rem;
-    padding-block: 5rem;
-    @include flex-gap(2rem);
-    &__header {
-        @include flex-gap(0.75rem);
+  background: $bg-soft;
+  padding-inline: 1.5rem;
+  padding-block: 5rem;
+
+  @include flex-gap(2rem);
+
+  @include tablet {
+    padding: 6rem 3rem;
+  }
+  &__header {
+    @include flex-gap(0.75rem);
+  }
+  &__title {
+    @include display-m;
+  }
+
+  &__list {
+    @include tablet {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
     }
-    &__title {
-        @include display-m;
-    }
+  }
 }
