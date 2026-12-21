@@ -9,6 +9,14 @@
   border-radius: 1.5rem;
   border: 1px solid $border-subtle;
   margin-bottom: 5rem;
+
+  @include tablet {
+    width: 80%;
+    margin: 0 auto; 
+    margin-bottom: 5rem;
+
+    @include flex-gap(2rem);
+  }
   &__title {
     @include heading-lg;
   }
